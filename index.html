@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KTM 390 DUKE R — Atlantic Blue Flagship Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <input type="file" id="photoFileInput" accept="image/*" hidden />
+
+  <header class="top-header">
+    <a href="#top" class="brand">
+      <div class="brand-mark">390</div>
+      <div class="brand-text">
+        <strong>KTM DUKE R</strong>
+        <span>Atlantic Blue Showcase</span>
+      </div>
+    </a>
+    <div class="header-actions">
+      <button class="btn btn-audio" id="globalAudioBtn" type="button" aria-pressed="false">
+        <span class="dot-live"></span>
+        <span>Hear LC4c</span>
+      </button>
+      <button class="btn hide-sm" id="uploadHeaderBtn" type="button">Upload Photo</button>
+      <a href="#portfolio" class="btn btn-primary">Configurator</a>
+    </div>
+  </header>
+
+  <nav class="chapter-nav" aria-label="Showcase chapters">
+    <div class="chapter-nav-inner">
+      <a href="#performance" class="chapter-link active"><b>01</b> Performance</a>
+      <a href="#cockpit" class="chapter-link"><b>02</b> Cockpit</a>
+      <a href="#design" class="chapter-link"><b>03</b> Design</a>
+      <a href="#suspension" class="chapter-link"><b>04</b> Suspension</a>
+      <a href="#details" class="chapter-link"><b>05</b> Tech Details</a>
+      <a href="#media" class="chapter-link"><b>06</b> Media Gallery</a>
+      <a href="#portfolio" class="chapter-link"><b>07</b> Rider Portfolio</a>
+    </div>
+  </nav>
+
+  <main id="top">
+    <!-- HERO STUDIO STAGE -->
+    <section class="hero rim-atlantic" id="heroStageSection">
+      <div class="container">
+        <div class="hero-top">
+          <div>
+            <div class="eyebrow">Gen-3 Streetfighter · Flagship Monograph</div>
+            <h1 class="hero-title">DUKE <em>390R</em></h1>
+            <p class="hero-subtitle">398.63 cc LC4c · Atlantic Blue &amp; KTM Orange Trellis</p>
+          </div>
+          <p class="hero-tagline">
+            Engineered as a scalpel for Indian twisties and city sprints alike—pairing aggressive steel-trellis geometry, bonded TFT telemetry, and WP APEX damping inside a razor-sharp silhouette.
+          </p>
+        </div>
+
+        <div class="studio-bay" id="studioBay" title="Drag and drop duke390r.avif here to replace the studio visual">
+          <div class="floor-grid"></div>
+          <div class="hud-bracket hb-tl"></div>
+          <div class="hud-bracket hb-tr"></div>
+          <div class="hud-bracket hb-bl"></div>
+          <div class="hud-bracket hb-br"></div>
+
+          <div class="hud-label" id="stageStatusLabel">Studio Bay · Vector Render</div>
+
+          <div class="stage-toolbar">
+            <button class="chip-btn active" data-rim="rim-atlantic" type="button">Atlantic</button>
+            <button class="chip-btn" data-rim="rim-orange" type="button">Orange</button>
+            <button class="chip-btn" data-rim="rim-studio" type="button">Studio</button>
+            <button class="chip-btn" id="toggleFrameBtn" type="button">Clean White</button>
+            <button class="chip-btn" id="toggleSourceBtn" type="button" style="display:none;">My Photo</button>
+            <button class="chip-btn" id="uploadBayBtn" type="button">Load Photo</button>
+          </div>
+
+          <div class="bike-visual-wrap">
+            <img id="bikePhotoEl" class="bike-photo" alt="KTM 390 Duke R Atlantic Blue" />
+
+            <svg id="bikeVectorEl" class="bike-svg" viewBox="0 0 1100 580" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="KTM 390 Duke R Atlantic Blue side profile">
+              <defs>
+                <linearGradient id="tankBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#2E86A3"/>
+                  <stop offset="48%" stop-color="#19566B"/>
+                  <stop offset="100%" stop-color="#0B2E3B"/>
+                </linearGradient>
+                <linearGradient id="tankCrown" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#7B8894"/>
+                  <stop offset="55%" stop-color="#4A5560"/>
+                  <stop offset="100%" stop-color="#2A3138"/>
+                </linearGradient>
+                <linearGradient id="ktmOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#FF7F24"/>
+                  <stop offset="55%" stop-color="#FF5A00"/>
+                  <stop offset="100%" stop-color="#CC4000"/>
+                </linearGradient>
+                <linearGradient id="tireGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#25292E"/>
+                  <stop offset="50%" stop-color="#121417"/>
+                  <stop offset="100%" stop-color="#090A0C"/>
+                </linearGradient>
+                <linearGradient id="forkChrome" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#9CA6B2"/>
+                  <stop offset="50%" stop-color="#EEF2F6"/>
+                  <stop offset="100%" stop-color="#747F8A"/>
+                </linearGradient>
+                <linearGradient id="engineMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#363D45"/>
+                  <stop offset="50%" stop-color="#1E2329"/>
+                  <stop offset="100%" stop-color="#0F1216"/>
+                </linearGradient>
+                <filter id="drlBlur" x="-60%" y="-60%" width="220%" height="220%">
+                  <feGaussianBlur stdDeviation="5" result="blur"/>
+                  <feMerge>
+                    <feMergeNode in="blur"/>
+                    <feMergeNode in="SourceGraphic"/>
+                  </feMerge>
+                </filter>
+                <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#000000" stop-opacity="0.72"/>
+                  <stop offset="65%" stop-color="#000000" stop-opacity="0.28"/>
+                  <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+
+              <ellipse cx="545" cy="526" rx="415" ry="26" fill="url(#floorShadow)" />
+
+              <g id="rearWheel">
+                <circle cx="245" cy="402" r="124" fill="none" stroke="url(#tireGrad)" stroke-width="38"/>
+                <circle cx="245" cy="402" r="142" fill="none" stroke="#1E2228" stroke-width="2" opacity="0.5"/>
+                <circle cx="245" cy="402" r="102" fill="none" stroke="url(#ktmOrange)" stroke-width="11"/>
+                <g stroke="url(#ktmOrange)" stroke-width="8" stroke-linecap="round">
+                  <line x1="245" y1="402" x2="245" y2="304"/>
+                  <line x1="245" y1="402" x2="338" y2="371"/>
+                  <line x1="245" y1="402" x2="303" y2="482"/>
+                  <line x1="245" y1="402" x2="187" y2="482"/>
+                  <line x1="245" y1="402" x2="152" y2="371"/>
+                </g>
+                <circle cx="245" cy="402" r="56" fill="none" stroke="#B6C0CA" stroke-width="12" opacity="0.9"/>
+                <circle cx="245" cy="402" r="56" fill="none" stroke="#22262C" stroke-width="2" stroke-dasharray="6 8"/>
+                <circle cx="245" cy="402" r="44" fill="none" stroke="#FF5A00" stroke-width="4" opacity="0.8"/>
+                <circle cx="245" cy="402" r="21" fill="#171B20" stroke="#39414C" stroke-width="3"/>
+              </g>
+
+              <g id="frontWheel">
+                <circle cx="852" cy="402" r="122" fill="none" stroke="url(#tireGrad)" stroke-width="36"/>
+                <circle cx="852" cy="402" r="139" fill="none" stroke="#1E2228" stroke-width="2" opacity="0.5"/>
+                <circle cx="852" cy="402" r="101" fill="none" stroke="url(#ktmOrange)" stroke-width="11"/>
+                <g stroke="url(#ktmOrange)" stroke-width="8" stroke-linecap="round">
+                  <line x1="852" y1="402" x2="882" y2="308"/>
+                  <line x1="852" y1="402" x2="946" y2="430"/>
+                  <line x1="852" y1="402" x2="835" y2="500"/>
+                  <line x1="852" y1="402" x2="758" y2="425"/>
+                  <line x1="852" y1="402" x2="788" y2="322"/>
+                </g>
+                <circle cx="852" cy="402" r="70" fill="none" stroke="#CFD7DF" stroke-width="15"/>
+                <circle cx="852" cy="402" r="70" fill="none" stroke="#242930" stroke-width="2.5" stroke-dasharray="5 9"/>
+                <circle cx="852" cy="402" r="54" fill="none" stroke="#1A1E24" stroke-width="12"/>
+                <circle cx="852" cy="402" r="46" fill="none" stroke="#FF5A00" stroke-width="5"/>
+                <circle cx="852" cy="402" r="20" fill="#171B20" stroke="#39414C" stroke-width="3"/>
+              </g>
+
+              <path d="M180 280 Q245 256 324 292 L310 310 Q245 280 188 294 Z" fill="#181C22" stroke="#2C333D" stroke-width="1.5"/>
+              <path d="M210 202 L124 226 L112 246 L124 248 L142 232 L226 218 Z" fill="#14181E" stroke="#2E3640"/>
+              <polygon points="108,244 128,248 118,266 102,262" fill="#2A3138"/>
+
+              <path d="M236 396 L455 372 L470 406 L252 414 Z" fill="#1B2027" stroke="#38414C" stroke-width="2"/>
+              <path d="M276 394 L438 380 L442 394 L278 404 Z" fill="#0E1116" stroke="#252B33"/>
+              <circle cx="245" cy="402" r="8" fill="#B5BFC9"/>
+
+              <path d="M626 368 L628 430 Q626 446 602 446 L465 446" fill="none" stroke="#B4BCC4" stroke-width="14" stroke-linecap="round"/>
+              <path d="M472 446 L444 418 L398 432 L416 456 L472 456 Z" fill="#1A1F26" stroke="#3A424D" stroke-width="1.5"/>
+
+              <path d="M452 292 L620 286 L640 342 L612 428 L470 426 L442 365 Z" fill="url(#engineMetal)" stroke="#3B434E" stroke-width="2"/>
+              <path d="M518 282 L610 278 L620 340 L525 344 Z" fill="#262C34" stroke="#46505C" stroke-width="1.5"/>
+              <circle cx="526" cy="390" r="37" fill="#1C2127" stroke="#4A5460" stroke-width="2.5"/>
+              <text x="526" y="395" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-weight="700" font-size="13" fill="#FF6600" letter-spacing="1.5">LC4c</text>
+              <polygon points="622,272 652,276 666,358 634,358" fill="#15191F" stroke="#45505C" stroke-width="2"/>
+
+              <g id="heroShock">
+                <line x1="406" y1="364" x2="486" y2="274" stroke="#222830" stroke-width="16" stroke-linecap="round"/>
+                <path d="M416 350 L438 352 L426 326 L450 328 L438 302 L464 304 L452 282 L476 284" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="486" cy="274" r="6" fill="#FF5A00"/>
+              </g>
+
+              <g stroke="url(#ktmOrange)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+                <path d="M446 286 L640 206 L702 192"/>
+                <path d="M446 286 L468 386"/>
+                <path d="M468 386 L516 266"/>
+                <path d="M446 286 L520 264 L570 302 L640 206"/>
+                <path d="M640 206 L658 272"/>
+                <path d="M518 264 L490 364"/>
+                <path d="M468 386 L524 416"/>
+              </g>
+
+              <path d="M446 280 L236 184 L208 190 L214 212 L348 258 L442 308 Z" fill="#5E6873" stroke="#85919E" stroke-width="1.5"/>
+              <path d="M262 204 L344 238 L398 256" fill="none" stroke="#1C2127" stroke-width="10"/>
+              <polygon points="348,256 446,238 456,282 372,296" fill="#181C22" stroke="#363E48"/>
+              <line x1="364" y1="292" x2="318" y2="338" stroke="#1D2228" stroke-width="7" stroke-linecap="round"/>
+
+              <path d="M214 184 L298 164 L322 186 L236 202 Z" fill="#1C2026" stroke="#363D47" stroke-width="1.5"/>
+              <path d="M318 214 L468 232 L506 218 L480 248 L334 238 Z" fill="#15191F" stroke="#2F3742" stroke-width="1.5"/>
+
+              <path d="M468 230 Q495 162 560 156 Q616 154 648 186 L614 228 L498 242 Z" fill="url(#tankCrown)" stroke="#8894A0" stroke-width="1.5"/>
+              <path d="M510 236 L546 184 L624 180 L768 308 L708 328 L640 278 L528 286 Z" fill="url(#tankBlue)" stroke="#3B93B0" stroke-width="1.5"/>
+              <path d="M622 276 L722 308 L698 342 L620 330 Z" fill="#323B45" stroke="#53606E" stroke-width="1.2"/>
+              <polygon points="622,190 676,192 708,220 658,218" fill="#FF5A00"/>
+              <text x="646" y="246" transform="rotate(33 646 246)" font-family="Barlow Condensed, sans-serif" font-weight="800" font-style="italic" font-size="36" fill="#FFFFFF" letter-spacing="2">DUKE</text>
+              <text x="676" y="280" transform="rotate(33 676 280)" font-family="Barlow Condensed, sans-serif" font-weight="800" font-style="italic" font-size="22" fill="#FF6600" letter-spacing="2">390</text>
+
+              <g id="heroFork">
+                <path d="M776 292 Q846 266 912 316 L888 322 Q842 292 786 306 Z" fill="#5D6975" stroke="#8592A0" stroke-width="1.2"/>
+                <line x1="726" y1="168" x2="808" y2="322" stroke="#1E232A" stroke-width="22" stroke-linecap="round"/>
+                <line x1="726" y1="168" x2="808" y2="322" stroke="#4D5763" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+                <line x1="806" y1="316" x2="852" y2="402" stroke="url(#forkChrome)" stroke-width="14" stroke-linecap="round"/>
+                <polygon points="822,386 854,394 848,414 812,412" fill="#2A3139" stroke="#596472"/>
+                <path d="M780 356 L814 352 L822 394 L788 398 Z" fill="#171B22" stroke="#4A5460" stroke-width="1.5"/>
+                <circle cx="852" cy="402" r="8" fill="#B6C0CA"/>
+              </g>
+
+              <g id="heroHeadlight">
+                <path d="M708 166 L760 156 L788 228 L762 246 L724 224 Z" fill="#1A1F26" stroke="#404A56" stroke-width="1.5"/>
+                <path id="drlBeam" d="M758 160 L784 224 L760 238" fill="none" stroke="#E8F9FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#drlBlur)" opacity="0.88"/>
+                <polygon id="drlCone" points="784,186 1080,140 1080,320 778,236" fill="#D4F2FF" opacity="0.06"/>
+              </g>
+
+              <path d="M692 142 L724 140 L740 170 L712 174 Z" fill="#161A20" stroke="#39424E"/>
+              <line x1="696" y1="144" x2="646" y2="128" stroke="#252B33" stroke-width="8" stroke-linecap="round"/>
+              <circle cx="696" cy="144" r="6" fill="#FF5A00"/>
+              <line x1="692" y1="138" x2="710" y2="76" stroke="#1E232A" stroke-width="4" stroke-linecap="round"/>
+              <polygon points="692,60 732,54 736,80 704,88" fill="#1D2229" stroke="#5F6B7A" stroke-width="2"/>
+            </svg>
+
+            <div class="hotspots-layer" aria-label="Engineering hotspots">
+              <button class="hotspot" style="left:72%;top:35%;" data-dossier="aero" type="button" aria-label="Inspect LED headlight"><span class="hotspot-tip">Boomerang LED</span></button>
+              <button class="hotspot" style="left:59%;top:39%;" data-dossier="tank" type="button" aria-label="Inspect Atlantic Blue tank"><span class="hotspot-tip">Atlantic Blue Tank</span></button>
+              <button class="hotspot" style="left:49%;top:53%;" data-dossier="chassis" type="button" aria-label="Inspect trellis frame"><span class="hotspot-tip">Trellis Chassis</span></button>
+              <button class="hotspot" style="left:52%;top:69%;" data-dossier="engine" type="button" aria-label="Inspect LC4c engine"><span class="hotspot-tip">398.63 cc LC4c</span></button>
+              <button class="hotspot" style="left:41%;top:55%;" data-dossier="suspension" type="button" aria-label="Inspect WP APEX shock"><span class="hotspot-tip">WP APEX Shock</span></button>
+              <button class="hotspot" style="left:76%;top:70%;" data-dossier="brakes" type="button" aria-label="Inspect radial front brake"><span class="hotspot-tip">320 mm Radial Disc</span></button>
+            </div>
+          </div>
+
+          <div class="stage-footer-bar">
+            <span>Tap pulsing nodes to open engineering dossiers</span>
+            <span>Drag &amp; drop duke390r.avif anywhere in bay</span>
+          </div>
+        </div>
+
+        <div class="spotlight-rail" role="list">
+          <button class="spotlight-card" data-dossier="engine" type="button" role="listitem">
+            <div><div class="spot-idx">DOSSIER 01</div><div class="spot-title">LC4c Powerplant</div><div class="spot-metric">398.63 cc · 46 PS · 39 Nm</div><p class="spot-desc">Larger airbox, optimised cylinder head, and 6-speed gearbox with optional Quickshifter+ calibration.</p></div>
+            <div class="spot-cta">Explore details <span>→</span></div>
+          </button>
+          <button class="spotlight-card" data-dossier="chassis" type="button" role="listitem">
+            <div><div class="spot-idx">DOSSIER 02</div><div class="spot-title">Trellis Architecture</div><div class="spot-metric">2-Piece Frame + Die-Cast Subframe</div><p class="spot-desc">Powder-coated KTM Orange steel main frame mated to a pressure die-cast aluminium rear subframe.</p></div>
+            <div class="spot-cta">Explore details <span>→</span></div>
+          </button>
+          <button class="spotlight-card" data-dossier="suspension" type="button" role="listitem">
+            <div><div class="spot-idx">DOSSIER 03</div><div class="spot-title">WP APEX Damping</div><div class="spot-metric">43 mm USD · 150 mm Travel</div><p class="spot-desc">Split-piston rebound &amp; compression adjustment up front with an offset white-spring rear monoshock.</p></div>
+            <div class="spot-cta">Explore details <span>→</span></div>
+          </button>
+          <button class="spotlight-card" data-dossier="brakes" type="button" role="listitem">
+            <div><div class="spot-idx">DOSSIER 04</div><div class="spot-title">Radial Braking System</div><div class="spot-metric">320 mm Front · Supermoto ABS</div><p class="spot-desc">4-piston radial caliper biting a larger 320 mm front rotor with cornering-sensitive ABS modes.</p></div>
+            <div class="spot-cta">Explore details <span>→</span></div>
+          </button>
+          <button class="spotlight-card" data-dossier="aero" type="button" role="listitem">
+            <div><div class="spot-idx">DOSSIER 05</div><div class="spot-title">Boomerang LED &amp; Aero</div><div class="spot-metric">Integrated Air-Flow Shrouds</div><p class="spot-desc">Deeply sculpted Atlantic Blue shrouds funnel cool ambient air straight across the curved radiator.</p></div>
+            <div class="spot-cta">Explore details <span>→</span></div>
+          </button>
+          <button class="spotlight-card" data-dossier="tank" type="button" role="listitem">
+            <div><div class="spot-idx">DOSSIER 06</div><div class="spot-title">5" Bonded Glass TFT</div><div class="spot-metric">Track · Street · Rain Modes</div><p class="spot-desc">Anti-glare bonded display with turn-by-turn navigation readiness, shift flash, and launch control UI.</p></div>
+            <div class="spot-cta">Explore details <span>→</span></div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CH 01: PERFORMANCE & DYNO -->
+    <section class="chapter" id="performance">
+      <div class="container">
+        <div class="chapter-head">
+          <div>
+            <div class="eyebrow">Chapter 01 · Powertrain &amp; Telemetry</div>
+            <h2 class="chapter-title">Performance</h2>
+            <p class="chapter-lead">Built around KTM's latest-generation LC4c single-cylinder architecture, pushing sharp midrange punch and crisp top-end pull while staying nimble through dense traffic.</p>
+          </div>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar"><div class="pillar-val">LC4c</div><div class="pillar-label">Powertrain</div><p class="pillar-note">398.63 cc liquid-cooled DOHC single</p></div>
+          <div class="pillar"><div class="pillar-val">~5.5<sub>s</sub></div><div class="pillar-label">0–100 km/h</div><p class="pillar-note">Indicative roll-out figure (rider &amp; surface dependent)</p></div>
+          <div class="pillar"><div class="pillar-val">~115.4<sub>PS/L</sub></div><div class="pillar-label">Specific Output</div><p class="pillar-note">Approximate output density at crank</p></div>
+          <div class="pillar"><div class="pillar-val">46<sub>PS</sub></div><div class="pillar-label">Peak Power</div><p class="pillar-note">@ 8,500 rpm · 39 Nm @ 6,500 rpm</p></div>
+        </div>
+
+        <div class="dyno-shell">
+          <div class="dyno-toolbar">
+            <div class="dyno-readout">
+              <div><span>RPM</span><strong id="dynoRpm">6,500</strong></div>
+              <div><span>Power (Gen-3)</span><strong id="dynoPs" style="color:var(--orange);">36.1 PS</strong></div>
+              <div><span>Torque (Gen-3)</span><strong id="dynoNm" style="color:var(--atlantic-bright);">39.0 Nm</strong></div>
+            </div>
+            <div class="seg-group" role="group" aria-label="Dyno comparison toggle">
+              <button class="seg-btn active" data-dyno="gen3" type="button">Gen-3 (399 cc)</button>
+              <button class="seg-btn" data-dyno="compare" type="button">Compare vs Gen-2 (373 cc)</button>
+            </div>
+          </div>
+          <div class="dyno-canvas-wrap"><canvas id="dynoCanvas"></canvas></div>
+          <div class="dyno-legend">
+            <span><i class="leg-swatch" style="background:#FF6600;"></i>Gen-3 Power (PS)</span>
+            <span><i class="leg-swatch" style="background:#2F8CA8;"></i>Gen-3 Torque (Nm)</span>
+            <span><i class="leg-swatch" style="border-top:2px dashed #8C96A5;"></i>Illustrative Gen-2 Curve</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CH 02: 5" TFT COCKPIT -->
+    <section class="chapter" id="cockpit">
+      <div class="container">
+        <div class="chapter-head">
+          <div>
+            <div class="eyebrow">Chapter 02 · Interactive Telemetry</div>
+            <h2 class="chapter-title">5" TFT Cockpit</h2>
+            <p class="chapter-lead">Switch ride modes, hold the throttle button (or press and hold <strong>Spacebar</strong>) to sweep the rev counter, flash the shift lights, and trigger Quickshifter+ upshifts.</p>
+          </div>
+        </div>
+
+        <div class="cockpit-grid">
+          <div class="tft-bezel mode-street" id="tftBezel">
+            <div class="shift-strip" id="shiftStrip">
+              <div class="shift-led"></div><div class="shift-led"></div><div class="shift-led"></div><div class="shift-led"></div>
+              <div class="shift-led"></div><div class="shift-led"></div><div class="shift-led"></div><div class="shift-led"></div>
+              <div class="shift-led"></div><div class="shift-led"></div><div class="shift-led"></div><div class="shift-led"></div>
+            </div>
+            <div class="tft-screen">
+              <div class="tft-top">
+                <span class="tft-badge" id="tftModeBadge">STREET</span>
+                <span id="tftAbsLabel">ABS: ROAD · MTC: ON</span>
+                <span id="tftClock">--:-- IST</span>
+              </div>
+              <div class="tft-mid">
+                <div>
+                  <div class="tft-speed-val" id="tftSpeed">0</div>
+                  <div class="tft-speed-unit">KM/H · DIGITAL</div>
+                </div>
+                <div class="tft-gear" id="tftGear">N</div>
+                <div class="tft-lean-box">
+                  <svg class="lean-arc" viewBox="0 0 120 64" aria-hidden="true">
+                    <path d="M12 56 A48 48 0 0 1 108 56" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="6"/>
+                    <line id="leanNeedle" x1="60" y1="56" x2="60" y2="14" stroke="#FF6600" stroke-width="3" stroke-linecap="round"/>
+                    <circle cx="60" cy="56" r="5" fill="#FFFFFF"/>
+                  </svg>
+                  <div class="tft-speed-unit" id="tftLeanTxt">LEAN 0°</div>
+                </div>
+              </div>
+              <div>
+                <div class="rpm-bar-track"><div class="rpm-bar-fill" id="rpmBarFill"></div></div>
+                <div class="rpm-ticks"><span>0</span><span>2k</span><span>4k</span><span>6k</span><span>8k</span><span style="color:var(--orange);">10.5k</span></div>
+              </div>
+              <div class="tft-bottom">
+                <div><span>ENGINE TEMP</span><strong id="tftTemp">82 °C</strong></div>
+                <div><span>BATTERY</span><strong>12.8 V</strong></div>
+                <div><span>RPM LIVE</span><strong id="tftRpmTxt">1,450 RPM</strong></div>
+                <div><span>THROTTLE</span><strong id="tftThrottle">0%</strong></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cockpit-ctrl">
+            <div>
+              <div class="mono-label">Select Ride Mode</div>
+              <div class="mode-grid">
+                <button class="mode-btn active" data-mode="street" type="button">Street</button>
+                <button class="mode-btn" data-mode="rain" type="button">Rain</button>
+                <button class="mode-btn" data-mode="track" type="button">Track</button>
+              </div>
+              <p id="modeDesc" class="mode-desc">Balanced throttle response with Road ABS and traction control calibrated for brisk daily rides and weekend highways.</p>
+            </div>
+            <div class="ctrl-stack">
+              <button class="rev-trigger" id="revTriggerBtn" type="button">Hold to Rev / Launch</button>
+              <button class="btn" id="resetGearBtn" type="button">Drop to Neutral</button>
+              <p class="ctrl-tip">Enable "Hear LC4c" in the header for synthesized single-cylinder audio.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CH 03: GALLERY-WHITE DESIGN -->
+    <section class="chapter chapter-white" id="design">
+      <div class="container">
+        <div class="chapter-head">
+          <div>
+            <div class="eyebrow">Chapter 03 · Form &amp; Ergonomics</div>
+            <h2 class="chapter-title">Sculpted For Control</h2>
+            <p class="chapter-lead">An exposed orange trellis frame meets sharp Atlantic Blue tank extensions and a slim waist so riders can lock knees under braking and shift weight cleanly into corners.</p>
+          </div>
+          <div class="seat-toggle" role="group" aria-label="Seat height selector">
+            <button class="seat-btn active" data-seat="800" type="button">800 mm Standard</button>
+            <button class="seat-btn" data-seat="820" type="button">820 mm Tall Seat</button>
+          </div>
+        </div>
+
+        <div class="design-grid">
+          <div class="ergo-stage">
+            <svg viewBox="0 0 720 320" width="100%" xmlns="http://www.w3.org/2000/svg" aria-label="Seat height ergonomics schematic">
+              <line x1="20" y1="286" x2="700" y2="286" stroke="#0A0D12" stroke-width="1.5" stroke-dasharray="6 4"/>
+              <text x="32" y="276" font-family="JetBrains Mono, monospace" font-size="11" fill="#535D6A">GROUND LEVEL (0 mm)</text>
+              <circle cx="155" cy="220" r="65" fill="none" stroke="#1D2430" stroke-width="4"/>
+              <circle cx="565" cy="220" r="65" fill="none" stroke="#1D2430" stroke-width="4"/>
+              <polyline points="155,220 315,195 450,120 565,220" fill="none" stroke="#FF5A00" stroke-width="5" stroke-linejoin="round"/>
+              <path d="M350 132 L440 88 L495 148 L430 175 Z" fill="#1D5F75" opacity="0.9"/>
+              <g id="ergoSeatGroup">
+                <path d="M210 128 L355 138 L372 152 L222 146 Z" fill="#0A0D12"/>
+                <line x1="285" y1="142" x2="285" y2="286" stroke="#FF5A00" stroke-width="1.8" stroke-dasharray="4 4"/>
+                <rect x="234" y="196" width="102" height="26" fill="#FFFFFF" stroke="#0A0D12"/>
+                <text id="ergoHeightSvgTxt" x="285" y="214" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="12" fill="#0A0D12">800 mm</text>
+              </g>
+              <line x1="448" y1="118" x2="424" y2="86" stroke="#0A0D12" stroke-width="5" stroke-linecap="round"/>
+              <line x1="155" y1="306" x2="565" y2="306" stroke="#535D6A" stroke-width="1"/>
+              <text x="360" y="302" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#535D6A">WHEELBASE ~1,357 mm</text>
+            </svg>
+          </div>
+
+          <div>
+            <div class="ergo-metrics">
+              <div class="ergo-cell"><span>Seat Height</span><strong id="ergoSeatVal">800 mm</strong></div>
+              <div class="ergo-cell"><span>Ground Clearance</span><strong>~183 mm</strong></div>
+              <div class="ergo-cell"><span>Knee Posture</span><strong id="ergoKneeVal">Balanced</strong></div>
+              <div class="ergo-cell"><span>Confidence Feel</span><strong id="ergoReachVal">Easy Flat-Foot</strong></div>
+            </div>
+            <p class="ergo-copy" id="ergoNoteText">At 800 mm, the narrow waist lets riders confidently plant both feet at signals while keeping sporty ground clearance for canyon lean angles.</p>
+            <div class="design-bullets">
+              <div><b>Finish Palette</b><span>Atlantic Blue · Matte Gunmetal · KTM Orange</span></div>
+              <div><b>Wheel Design</b><span>5-Spoke Lightweight Cast Alloy</span></div>
+              <div><b>Lighting Signature</b><span>Split LED Projector + Boomerang DRLs</span></div>
+              <div><b>Fuel Capacity</b><span>~15 L Metal-Framed Tank</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CH 04: WP APEX LAB -->
+    <section class="chapter" id="suspension">
+      <div class="container">
+        <div class="chapter-head">
+          <div>
+            <div class="eyebrow">Chapter 04 · Chassis Dynamics</div>
+            <h2 class="chapter-title">WP APEX Lab</h2>
+            <p class="chapter-lead">Dial in front compression, rebound, and rear preload clickers or switch between three street and canyon presets to preview damper response.</p>
+          </div>
+        </div>
+
+        <div class="susp-grid">
+          <div class="susp-card">
+            <div class="preset-row">
+              <button class="chip-btn active" data-preset="city" type="button">City Commute</button>
+              <button class="chip-btn" data-preset="canyon" type="button">Canyon Carver</button>
+              <button class="chip-btn" data-preset="track" type="button">Track Attack</button>
+            </div>
+            <div class="slider-item"><div class="slider-head"><span>Front Compression (Clicks)</span><strong id="fcVal">2 / 5</strong></div><input type="range" id="fcSlider" min="1" max="5" value="2" /></div>
+            <div class="slider-item"><div class="slider-head"><span>Front Rebound (Clicks)</span><strong id="frVal">2 / 5</strong></div><input type="range" id="frSlider" min="1" max="5" value="2" /></div>
+            <div class="slider-item"><div class="slider-head"><span>Rear Rebound (Clicks)</span><strong id="rrVal">2 / 5</strong></div><input type="range" id="rrSlider" min="1" max="5" value="2" /></div>
+            <div class="slider-item no-mb"><div class="slider-head"><span>Rear Preload (Steps)</span><strong id="rpVal">3 / 10</strong></div><input type="range" id="rpSlider" min="1" max="10" value="3" /></div>
+          </div>
+
+          <div class="susp-card">
+            <div class="susp-viz">
+              <div class="damper-box">
+                <svg width="110" height="170" viewBox="0 0 110 170">
+                  <rect x="34" y="10" width="42" height="72" fill="#1D2430" stroke="#5F6D7C" stroke-width="2"/>
+                  <rect id="forkInnerSvg" x="42" y="76" width="26" height="78" fill="#CFD7DF" stroke="#8592A0" stroke-width="1.5"/>
+                  <rect x="30" y="148" width="50" height="14" rx="2" fill="#FF6600"/>
+                </svg>
+                <div class="damper-label" id="forkStateLbl">Plush Compliance</div>
+              </div>
+              <div class="damper-box">
+                <svg width="110" height="170" viewBox="0 0 110 170">
+                  <rect x="40" y="12" width="30" height="26" fill="#FF6600"/>
+                  <path id="shockCoilSvg" d="M34 44 L76 56 L34 68 L76 80 L34 92 L76 104 L34 116 L76 128 L55 138" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                  <rect x="44" y="138" width="22" height="24" fill="#2A313C" stroke="#586575"/>
+                </svg>
+                <div class="damper-label" id="shockStateLbl">Balanced Sag</div>
+              </div>
+            </div>
+            <div class="susp-advice" id="suspAdviceTxt">City Commute preset: softer compression absorbs potholes, expansion joints, and speed breakers without upsetting steering composure.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CH 05: TECH DETAILS -->
+    <section class="chapter" id="details">
+      <div class="container">
+        <div class="chapter-head">
+          <div>
+            <div class="eyebrow">Chapter 05 · Specification Dossier</div>
+            <h2 class="chapter-title">Technical Details</h2>
+            <p class="chapter-lead">Reference specifications for the Gen-3 KTM 390 Duke platform. Market fitments and weights can vary slightly by region and model year.</p>
+          </div>
+        </div>
+
+        <div class="accordion">
+          <div class="acc-item open">
+            <button class="acc-trigger" type="button"><div class="acc-left"><span class="acc-num">01</span><span class="acc-title">Powertrain &amp; Transmission</span></div><span class="acc-icon">+</span></button>
+            <div class="acc-panel">
+              <table class="acc-table">
+                <tr><th>Engine Architecture</th><td>Single-cylinder, 4-stroke, liquid-cooled DOHC (LC4c)</td></tr>
+                <tr><th>Displacement</th><td>398.63 cc</td></tr>
+                <tr><th>Peak Power</th><td>46 PS (33.8 kW) @ 8,500 rpm</td></tr>
+                <tr><th>Peak Torque</th><td>39 Nm @ 6,500 rpm</td></tr>
+                <tr><th>Gearbox &amp; Clutch</th><td>6-speed with PASC slipper clutch; Quickshifter+ ready</td></tr>
+              </table>
+            </div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-trigger" type="button"><div class="acc-left"><span class="acc-num">02</span><span class="acc-title">Chassis &amp; Suspension</span></div><span class="acc-icon">+</span></button>
+            <div class="acc-panel">
+              <table class="acc-table">
+                <tr><th>Frame Design</th><td>Steel trellis main frame + pressure die-cast aluminium subframe</td></tr>
+                <tr><th>Front Fork</th><td>WP APEX USD 43 mm open-cartridge (150 mm travel)</td></tr>
+                <tr><th>Rear Monoshock</th><td>WP APEX split-piston offset shock (150 mm travel)</td></tr>
+                <tr><th>Steering Head Angle</th><td>~66°</td></tr>
+              </table>
+            </div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-trigger" type="button"><div class="acc-left"><span class="acc-num">03</span><span class="acc-title">Brakes, Wheels &amp; Tyres</span></div><span class="acc-icon">+</span></button>
+            <div class="acc-panel">
+              <table class="acc-table">
+                <tr><th>Front Brake</th><td>320 mm radial floating disc, 4-piston caliper</td></tr>
+                <tr><th>Rear Brake</th><td>240 mm disc, single-piston floating caliper</td></tr>
+                <tr><th>ABS System</th><td>Dual-channel with Cornering &amp; Supermoto ABS modes</td></tr>
+                <tr><th>Tyre Sizes</th><td>110/70 R17 front · 150/60 R17 rear</td></tr>
+              </table>
+            </div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-trigger" type="button"><div class="acc-left"><span class="acc-num">04</span><span class="acc-title">Dimensions &amp; Electronics</span></div><span class="acc-icon">+</span></button>
+            <div class="acc-panel">
+              <table class="acc-table">
+                <tr><th>Seat Height</th><td>800 mm std (820 mm optional tall seat)</td></tr>
+                <tr><th>Ground Clearance</th><td>~183 mm</td></tr>
+                <tr><th>Kerb Weight</th><td>~168.3 kg (wet, approx.)</td></tr>
+                <tr><th>Fuel Tank Capacity</th><td>~15 L</td></tr>
+                <tr><th>Display &amp; Aids</th><td>5" bonded glass TFT, Ride Modes, MTC, Launch Control UI</td></tr>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CH 06: MEDIA GALLERY -->
+    <section class="chapter" id="media">
+      <div class="container">
+        <div class="chapter-head">
+          <div>
+            <div class="eyebrow">Chapter 06 · Visual &amp; Acoustic Archive</div>
+            <h2 class="chapter-title">Media Gallery</h2>
+          </div>
+          <div class="tab-bar" role="tablist">
+            <button class="tab-btn active" data-tab="photos" type="button" role="tab">Photos</button>
+            <button class="tab-btn" data-tab="visuals" type="button" role="tab">Visuals</button>
+            <button class="tab-btn" data-tab="audios" type="button" role="tab">Audios</button>
+          </div>
+        </div>
+
+        <div class="tab-pane active" id="tab-photos">
+          <div class="gallery-grid">
+            <button class="media-card" data-dossier="aero" type="button">
+              <div class="media-card-bg" style="background:radial-gradient(circle at 70% 35%, rgba(47,140,168,0.45), #090C11 72%);"></div>
+              <div class="media-card-meta"><span>Studio Plate 01</span><h4>Atlantic Blue Profile</h4></div>
+            </button>
+            <button class="media-card" data-dossier="chassis" type="button">
+              <div class="media-card-bg" style="background:linear-gradient(135deg, rgba(255,102,0,0.34), #0B0E14 68%);"></div>
+              <div class="media-card-meta"><span>Studio Plate 02</span><h4>Orange Trellis Core</h4></div>
+            </button>
+            <button class="media-card" data-dossier="engine" type="button">
+              <div class="media-card-bg" style="background:radial-gradient(circle at 30% 65%, rgba(255,102,0,0.28), #0A0D12 68%);"></div>
+              <div class="media-card-meta"><span>Studio Plate 03</span><h4>LC4c Engine Bay</h4></div>
+            </button>
+          </div>
+        </div>
+
+        <div class="tab-pane" id="tab-visuals">
+          <div class="gallery-grid">
+            <button class="media-card" data-dossier="suspension" type="button">
+              <div class="media-card-bg" style="background:repeating-linear-gradient(90deg, rgba(255,255,255,0.04) 0 1px, transparent 1px 28px), radial-gradient(circle at 50% 45%, rgba(29,95,117,0.5), #070A0F 75%);"></div>
+              <div class="media-card-meta"><span>Blueprint Study</span><h4>Offset Monoshock Geometry</h4></div>
+            </button>
+            <button class="media-card" data-dossier="brakes" type="button">
+              <div class="media-card-bg" style="background:repeating-radial-gradient(circle at 60% 50%, rgba(255,102,0,0.16) 0 2px, transparent 2px 18px), #080B10;"></div>
+              <div class="media-card-meta"><span>Brake Thermal View</span><h4>320 mm Rotor Dissipation</h4></div>
+            </button>
+            <button class="media-card" data-dossier="tank" type="button">
+              <div class="media-card-bg" style="background:linear-gradient(120deg, #0D2F3B 0%, #090C11 55%, #2D180A 100%);"></div>
+              <div class="media-card-meta"><span>Cockpit UI Study</span><h4>5" TFT Night Contrast</h4></div>
+            </button>
+          </div>
+        </div>
+
+        <div class="tab-pane" id="tab-audios">
+          <div class="audio-deck">
+            <div class="audio-card">
+              <div><h4>Cold Start &amp; Idle</h4><p>Synthesized LC4c single-cylinder thump settling around ~1,450 rpm idle.</p></div>
+              <button class="btn btn-primary play-clip-btn" data-clip="idle" type="button">Play Sample</button>
+            </div>
+            <div class="audio-card">
+              <div><h4>Quickshifter+ Pull</h4><p>Simulated 1→4 wide-open sweep with sharp ignition-cut shift barks.</p></div>
+              <button class="btn btn-primary play-clip-btn" data-clip="pull" type="button">Play Sample</button>
+            </div>
+            <div class="audio-card">
+              <div><h4>Downshift Blip</h4><p>Rev-matched deceleration blips down the gearbox into corner entry.</p></div>
+              <button class="btn btn-primary play-clip-btn" data-clip="blip" type="button">Play Sample</button>
+            </div>
+          </div>
+          <canvas id="waveCanvas"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- CH 07: RIDER PORTFOLIO -->
+    <section class="chapter" id="portfolio" style="border-bottom:none;">
+      <div class="container">
+        <div class="chapter-head">
+          <div>
+            <div class="eyebrow">Chapter 07 · Build Sheet &amp; Spec Card</div>
+            <h2 class="chapter-title">Munna Rider</h2>
+            <p class="chapter-lead">Curate KTM PowerParts add-ons, personalise your garage card, and print or export your build summary. Prices shown are approximate indicative INR estimates.</p>
+          </div>
+        </div>
+
+        <div class="config-grid">
+          <div>
+            <div class="parts-list" id="partsList">
+              <label class="part-row"><input type="checkbox" value="Akrapovič Slip-On" data-price="38000" /><div class="part-info"><strong>Akrapovič Slip-On Exhaust</strong><span>Titanium sleeve with sharper exhaust note</span></div><span class="part-price">~₹38,000</span></label>
+              <label class="part-row"><input type="checkbox" value="820 mm Ergo Seat" data-price="7500" /><div class="part-info"><strong>820 mm Ergo Rider Seat</strong><span>+20 mm height with extra highway foam support</span></div><span class="part-price">~₹7,500</span></label>
+              <label class="part-row"><input type="checkbox" value="Flyscreen Visor" data-price="4200" /><div class="part-info"><strong>Tinted Flyscreen Visor</strong><span>Reduces chest wind blast above ~100 km/h</span></div><span class="part-price">~₹4,200</span></label>
+              <label class="part-row"><input type="checkbox" value="Tail Tidy Kit" data-price="3800" /><div class="part-info"><strong>Minimalist Tail Tidy</strong><span>Compact aluminium plate holder for cleaner tail lines</span></div><span class="part-price">~₹3,800</span></label>
+              <label class="part-row"><input type="checkbox" value="Crash Guard & Sliders" data-price="8500" /><div class="part-info"><strong>Frame Sliders &amp; Engine Guard</strong><span>Added protection for trellis and engine casings</span></div><span class="part-price">~₹8,500</span></label>
+              <label class="part-row"><input type="checkbox" value="Tank Pad & Knee Grips" data-price="2400" /><div class="part-info"><strong>Textured Tank Pad &amp; Grips</strong><span>Protects Atlantic Blue finish &amp; boosts corner grip</span></div><span class="part-price">~₹2,400</span></label>
+            </div>
+
+            <div class="rider-form">
+              <div class="field"><label for="riderNameIn">Rider Name</label><input id="riderNameIn" type="text" value="Owner Edition" maxlength="40" /></div>
+              <div class="field"><label for="riderCityIn">Garage City</label><input id="riderCityIn" type="text" value="India" maxlength="40" /></div>
+              <div class="field"><label for="bikeNickIn">Build Codename</label><input id="bikeNickIn" type="text" value="Atlantic Blade" maxlength="32" /></div>
+              <div class="field">
+                <label for="rideStyleIn">Primary Focus</label>
+                <select id="rideStyleIn">
+                  <option value="Canyon & Weekend Touring">Canyon &amp; Weekend Touring</option>
+                  <option value="Daily City Streetfighter">Daily City Streetfighter</option>
+                  <option value="Track Day Ready">Track Day Ready</option>
+                </select>
+              </div>
+              <div class="field full"><label for="buildNoIn">Registration / Build Serial</label><input id="buildNoIn" type="text" value="DUKE-390R-AB01" maxlength="28" /></div>
+            </div>
+          </div>
+
+          <div class="cert-card" id="riderCertCard">
+            <div class="cert-top">
+              <div><small>Official Portfolio Spec Card</small><h3 id="certBikeName">Atlantic Blade</h3></div>
+              <div class="cert-id" id="certSerial">DUKE-390R-AB01</div>
+            </div>
+            <div class="cert-meta">
+              <div><span>Rider</span><strong id="certRider">Owner Edition</strong></div>
+              <div><span>Garage</span><strong id="certCity">India</strong></div>
+              <div><span>Platform</span><strong>KTM 390 DUKE R · Gen-3</strong></div>
+              <div><span>Colourway</span><strong>Atlantic Blue / Orange</strong></div>
+              <div><span>Focus</span><strong id="certStyle">Canyon &amp; Weekend Touring</strong></div>
+              <div><span>Suspension</span><strong id="certSusp">City Commute (2/2/2/3)</strong></div>
+            </div>
+            <div class="cert-parts">
+              <h5>Selected PowerParts</h5>
+              <div class="cert-chips" id="certChips"><span class="cert-chip">Stock Factory Specification</span></div>
+            </div>
+            <div class="cert-totals"><span>Est. PowerParts Total</span><strong id="certTotal">₹0</strong></div>
+            <p class="cert-note">Ex-showroom price and dealer fitment charges vary by city and state (typically ~₹2.95–₹3.15 Lakh ex-showroom base range).</p>
+            <div class="cert-actions">
+              <button class="btn btn-primary" id="printCertBtn" type="button">Print / Save PDF</button>
+              <button class="btn" id="copyCertBtn" type="button">Copy Summary</button>
+              <button class="btn" id="downloadCertBtn" type="button">Download .TXT</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>KTM 390 DUKE R — Interactive Portfolio Monograph (Independent Showcase)</span>
+      <span>Modular HTML5 · CSS3 · Canvas · Inline SVG · Web Audio</span>
+    </div>
+  </footer>
+
+  <div class="overlay" id="drawerOverlay"></div>
+  <aside class="drawer" id="dossierDrawer" aria-hidden="true" aria-label="Engineering dossier">
+    <button class="drawer-close" id="drawerCloseBtn" type="button" aria-label="Close dossier">×</button>
+    <div class="drawer-cat" id="dCat">ENGINEERING</div>
+    <h3 class="drawer-title" id="dTitle">Component</h3>
+    <div class="drawer-stat" id="dStat">Spec highlight</div>
+    <p class="drawer-body" id="dBody"></p>
+    <div class="drawer-specs" id="dSpecs"></div>
+  </aside>
+
+  <div class="toast" id="toastEl">Copied to clipboard</div>
+
+  <script defer src="js/data.js"></script>
+  <script defer src="js/audio.js"></script>
+  <script defer src="js/studio.js"></script>
+  <script defer src="js/dyno.js"></script>
+  <script defer src="js/cockpit.js"></script>
+  <script defer src="js/controls.js"></script>
+  <script defer src="js/configurator.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
